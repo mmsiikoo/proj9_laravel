@@ -1,0 +1,55 @@
+GET http://localhost:80/api/item?id=99
+Accept: application/json
+
+###
+
+POST http://localhost:8000/api/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Anastasia",
+  "email": "anastasiia6@gmail.com",
+  "password": "password123"
+}
+
+<> 2026-03-10T011518.201.json
+<> 2026-03-10T010548.201.json
+
+###
+
+POST http://127.0.0.1:8000/api/categories
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer 1|1ShvnNmfzkJDasTWT8a683qhKhcWT0eNe3yfsxlx2fe25cd0
+
+{
+  "name": "Догляд за шкірою"
+}
+
+<> 2026-03-10T011534.201.json
+
+###
+
+POST http://127.0.0.1:8000/api/products
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer 1|1ShvnNmfzkJDasTWT8a683qhKhcWT0eNe3yfsxlx2fe25cd0
+
+{
+  "name": "Нічний крем з ретинолом",
+  "price": 550,
+  "category_id": 1
+}
+
+<> 2026-03-10T011617.201.json
+<> 2026-03-10T011126.500.json
+<> 2026-03-10T010621.201.json
+<> 2026-03-10T010017.500.json
+<> 2026-03-10T005747.401.json
+<> 2026-03-10T002922.201.json
+<> 2026-03-10T001832.500.json
+<> 2026-03-10T001610.500.json
+<> 2026-03-10T001026.404.html
+<> 2026-03-10T000733.404.html
+###
